@@ -1,0 +1,56 @@
+.Card-info {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: center;
+}
+
+.StudentCard {
+    width: 450px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 0;
+}
+
+.StudentCard h2 {
+    margin: 0 0 10px;
+    font-size: 1.5em;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.StudentCard p {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #555;
+    text-align: center;
+}
+
+.StudentCard button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    margin-left: 170px;
+}
+
+.student-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px 5px 0 0;
+}
+
+.student-image {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
