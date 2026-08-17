@@ -1,5 +1,6 @@
 import './StudentCard.css';
 
+// component 3
 function StudentCard({ name, address, age, image }) {
     return (
         <div>
